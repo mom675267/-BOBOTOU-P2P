@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BOBOTOU P2P — សេចក្ដីជូនដំណឹង</title>
+  <style>
+    :root{
+      --bg1: #00a1c6;
+      --bg2: #0077a3;
+      --text: #ffffff;
+      --notice-color: #ffeb3b;
+      --card-bg: rgba(255,255,255,0.06);
+      --card-border: rgba(255,255,255,0.12);
+      --risk-color: #ff9999;
+    }
+
+    *{box-sizing:border-box}
+    html,body{
+      height:100%;
+      margin:0;
+      font-family: "Khmer OS", "Noto Sans Khmer", "Segoe UI", Roboto, Arial, sans-serif;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background: linear-gradient(180deg, var(--bg1) 0%, var(--bg2) 100%);
+      padding:24px;
+      color:var(--text);
+    }
+
+    .container{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:10px;
+      width: min(920px, 96vw);
+    }
+
+    /* វង់មូល */
+    .big-circle {
+      width: clamp(160px, 30vmin, 260px);
+      height: clamp(160px, 30vmin, 260px);
+      border-radius:50%;
+      overflow:hidden;
+      border: 4px solid rgba(255,255,255,0.6);
+      box-shadow: 0 16px 40px rgba(0,0,0,0.28);
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .big-circle img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+
+    .title {
+      font-weight: 800;
+      letter-spacing: 1.6px;
+      font-size: clamp(16px, 2.4vmin, 24px);
+      text-transform: uppercase;
+      text-align:center;
+      text-shadow: 0 4px 14px rgba(0,0,0,0.45);
+      margin:8px 0 0 0;
+    }
+
+    .notice {
+      color: var(--notice-color);
+      font-size: clamp(14px, 2vmin, 20px);
+      font-weight: 700;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.45);
+      margin:6px 0 0 0;
+      text-align:center;
+    }
+
+    .message {
+      width: min(820px, 94%);
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      font-size: clamp(13px, 1.9vmin, 16px);
+      line-height: 1.6;
+      text-align: left;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+      margin-top: 6px;
+      white-space: pre-wrap;
+    }
+
+    /* អក្សរ "អំពីរហានិភ័យ" */
+    .risk {
+      margin-top: 10px;
+      font-size: clamp(13px, 2vmin, 18px);
+      font-weight: 600;
+      color: var(--risk-color);
+      text-shadow: 0 1px 6px rgba(0,0,0,0.4);
+      text-align: center;
+    }
+
+    /* ប្រអប់សារក្រោម "អំពីរហានិភ័យ" */
+    .risk-message {
+      width: min(820px, 94%);
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      font-size: clamp(13px, 1.9vmin, 16px);
+      line-height: 1.6;
+      text-align: left;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+      margin-top: 6px;
+      white-space: pre-wrap;
+    }
+
+    @media (max-width:420px){
+      .big-circle{ width: 140px; height:140px; border-width:3px;}
+      .title{ font-size:14px; letter-spacing:1.2px;}
+      .message, .risk-message{ font-size:13px; padding:12px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="big-circle">
+      <img src="https://i.postimg.cc/C1Qx11Gb/IMG-0132.jpg" alt="រូបភាពកណ្តាល">
+    </div>
+
+    <h1 class="title">BOBOTOU P2P</h1>
+    <div class="notice">សេចក្ដីជូនដំណឹង!</div>
+
+    <div class="message">
+យើងខ្ញុំសូមជម្រាបជូនដល់អតិថិជន របស់ ក្រុមហ៊ុន BOBOTOU ជាទីគោរព🙏  
+ដោយមានភាពរអាក់រអួល ពីទិន្ន័យ នៃអេបឬវេបសាយ ដោយបង្ករជាបញ្ហា ចម្បង មួយផ្នែកដែលបណ្ដាលមកពីទិន្ន័យ បញ្ចូលខុសប្រកតី។  
+ដូច្នេះ ពួកយើងបានខិតខំកែតម្រូវឡើងវិញ នូវបញ្ហាទាំងនេះ នឹង ជួយដោះស្រាយប្រព័ន្ធនេះអោយបានឆាប់រហ័ស ជូនលោកអ្នក។
+    </div>
+
+    <div class="risk">អំពីរហានិភ័យ</div>
+
+    <div class="risk-message">
+សូមអតិថិជនទាំងអស់ ដែលបានជាវ នៅអំឡុងពេលប្រតិបត្តិការ មានបញ្ហារ ដែលបណ្ដាលអោយមានការបាត់បង់ ទឹកប្រាក់ ឬ រូបិយប័ណ្ណណាមួយ កុំបារម្ភ។  
+ក្រុមហ៊ុន BOBOTOU យើងខុំនឹងរក្សារជូនទ្រព្យសម្បត្តិរបស់អតិថិជនទាំងអស់នៅដូចដើម។  
+សូមអតិថិជនទាំងអស់ ទុកចិត្តលើក្រុមហ៊ុនរបស់យើងខ្ញុំបាន។  
+ជាចុងក្រោយ យើងខ្ញុំសូមអភ័យទោសដល់អតិថិជនទាំងអស់ ដោយការយោគយល់និងក្ដីអនុគ្រោះ។ សូមអគុណ!
+    </div>
+  </div>
+</body>
+</html>
